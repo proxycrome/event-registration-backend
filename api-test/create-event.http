@@ -1,0 +1,10 @@
+POST http://localhost:8080/events
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyQGV4YW1wbGUuY29tIiwiZXhwIjoxNzk4MjQwNzQ0LCJ1c2VySWQiOjJ9.EJhlHy6JBeF8LKZboLU2mdaK29Utk-Au3U1pe2i-moU
+
+{
+  "name": "Test event 2",
+  "description": "Test event desc 2",
+  "location": "Test location 2",
+  "dateTime": "2026-12-23T15:30:00.000Z"
+}

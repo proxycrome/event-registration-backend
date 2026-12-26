@@ -1,0 +1,10 @@
+PUT http://localhost:8080/events/3
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyQGV4YW1wbGUuY29tIiwiZXhwIjoxNzk4MjM3NzAwLCJ1c2VySWQiOjJ9.sJuBjhGSnJlznMTcCSQWNaoVVMi66wB6pDIW5y3q8GM
+
+{
+  "name": "Updated test event",
+  "description": "A test event desc",
+  "location": "Test location (Updated!)",
+  "dateTime": "2026-12-23T16:25:34.000Z"
+}
